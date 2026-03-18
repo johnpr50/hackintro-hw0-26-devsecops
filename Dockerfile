@@ -1,7 +1,5 @@
-FROM alpine
-
-RUN apk add --no-cache bash curl
+FROM python:3.12-slim
 
 WORKDIR /app
 
-CMD ["echo", "Hello World"]
+CMD ["python3", "-c", "print('Hello World')"]
